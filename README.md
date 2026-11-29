@@ -4,7 +4,7 @@
 
 # Roman Urdu Sentiment Analysis
 
-Complete data science/NLP project for classifying Roman Urdu text as positive,
+complete data science/NLP project for classifying Roman Urdu text as positive,
 negative, or neutral. It includes data preparation, exploratory analysis,
 classical machine learning, a BiLSTM, a fine-tuned compact BERT model, model
 comparison, error analysis, and reusable prediction code.
@@ -17,7 +17,7 @@ comparison, error analysis, and reusable prediction code.
 
 ## Problem statement
 
-Online text contains useful opinions, but manually reading thousands of messages
+online text contains useful opinions, but manually reading thousands of messages
 is slow and impractical. The final project will classify a Roman Urdu sentence as
 positive, negative, or neutral. Roman Urdu is challenging because spelling is not
 standardized, messages are informal, and the same idea can be written in many ways.
@@ -52,22 +52,22 @@ The cleaning notebook:
 6. inspected text-length outliers but kept them because long text can still be valid;
 7. saved both the raw and cleaned CSV files.
 
-The cleaned data has no missing values, empty messages, duplicate normalized text,
+the cleaned data has no missing values, empty messages, duplicate normalized text,
 or known target conflicts.
 
 ## Key findings from EDA
 
-- Neutral is the largest class: 8,446 rows (43.34%).
-- Positive has 5,810 rows (29.81%).
-- Negative is the smallest class: 5,234 rows (26.85%).
-- The largest-to-smallest class ratio is 1.61:1, so Phase 2 should report macro-F1,
+- neutral is the largest class: 8,446 rows (43.34%).
+- positive has 5,810 rows (29.81%).
+- negative is the smallest class: 5,234 rows (26.85%).
+- the largest-to-smallest class ratio is 1.61:1, so Phase 2 should report macro-F1,
   precision, and recall in addition to accuracy.
-- The median message contains 10 words.
+- the median message contains 10 words.
 - 23.7% of messages contain five words or fewer, while 18.5% contain more than
   twenty words.
-- Character count and word count have a very strong correlation (0.99), so they
+- character count and word count have a very strong correlation (0.99), so they
   contain mostly overlapping length information.
-- The spelling variation visible in common words supports testing both word and
+- the spelling variation visible in common words supports testing both word and
   character n-grams in the classical ML phase.
 
 ## Preprocessing decisions
